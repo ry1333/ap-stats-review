@@ -1,0 +1,335 @@
+[
+  {
+    "id": 1,
+    "numeral": "I",
+    "title": "Exploring One-Variable Data",
+    "tagline": "The shape of a single story",
+    "topics": [
+      "Dotplots, histograms, stemplots",
+      "Mean, median, mode",
+      "Range, IQR, variance, standard deviation",
+      "Normal distributions & z-scores",
+      "The empirical rule"
+    ],
+    "weight": "15–23%",
+    "difficulty": 2,
+    "color": "#ff3d7f",
+    "bossName": "Skewness, the One-Tailed Wraith",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Displaying & summarizing one-variable data",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/quantitative-data-ap"
+      },
+      {
+        "kind": "khan",
+        "title": "Summary statistics deep dive",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/summarizing-quantitative-data-ap"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "numeral": "II",
+    "title": "Exploring Two-Variable Data",
+    "tagline": "When two things move together",
+    "topics": [
+      "Two-way tables & conditional frequencies",
+      "Scatterplots & association",
+      "Correlation coefficient r",
+      "Least-squares regression",
+      "Residuals & r²"
+    ],
+    "weight": "5–7%",
+    "difficulty": 2,
+    "color": "#2742d8",
+    "bossName": "Correlation, the False Prophet",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Two-variable quantitative data",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/bivariate-data-ap"
+      },
+      {
+        "kind": "khan",
+        "title": "Categorical data & two-way tables",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/analyzing-categorical-ap"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "numeral": "III",
+    "title": "Collecting Data",
+    "tagline": "How truth is gathered",
+    "topics": [
+      "Sampling methods (SRS, stratified, cluster, systematic)",
+      "Observational studies vs experiments",
+      "Randomization, blocking, blinding",
+      "Sources of bias",
+      "Scope of inference"
+    ],
+    "weight": "12–15%",
+    "difficulty": 2,
+    "color": "#ffb627",
+    "bossName": "Bias, the Hidden Hand",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Collecting data: sampling & experiments",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/gathering-data-ap"
+      },
+      {
+        "kind": "youtube",
+        "title": "Introduction to experiment design",
+        "channel": "Khan Academy",
+        "url": "https://www.youtube.com/watch?v=DaBq0naj0YY"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "numeral": "IV",
+    "title": "Probability & Random Variables",
+    "tagline": "The grammar of chance",
+    "topics": [
+      "Probability rules & conditional probability",
+      "Independence & mutually exclusive events",
+      "Discrete random variables & expected value",
+      "Binomial distribution",
+      "Geometric distribution"
+    ],
+    "weight": "10–20%",
+    "difficulty": 4,
+    "color": "#6c2c8e",
+    "bossName": "Probabilia, the Two-Faced",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Probability — rules & conditional",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/probability-ap"
+      },
+      {
+        "kind": "khan",
+        "title": "Random variables & probability distributions",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/random-variables-ap"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "numeral": "V",
+    "title": "Sampling Distributions",
+    "tagline": "The bridge to inference",
+    "topics": [
+      "Sampling distribution of the sample mean",
+      "Sampling distribution of the sample proportion",
+      "Central Limit Theorem",
+      "Bias & variability of estimators",
+      "Conditions for normality"
+    ],
+    "weight": "7–12%",
+    "difficulty": 4,
+    "color": "#00a896",
+    "bossName": "The Central Limit",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Sampling distributions",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/sampling-distribution-ap"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      },
+      {
+        "kind": "youtube",
+        "title": "jbstatistics — sampling distributions",
+        "channel": "jbstatistics",
+        "url": "https://www.youtube.com/channel/UCiHi6xXLzi9FMr9B0zgoHqA"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "numeral": "VI",
+    "title": "Inference for Proportions",
+    "tagline": "Testing what fraction is true",
+    "topics": [
+      "One-proportion z-interval",
+      "One-proportion z-test",
+      "Two-proportion z-procedures",
+      "Type I, Type II errors & power",
+      "Checking conditions"
+    ],
+    "weight": "12–15%",
+    "difficulty": 3,
+    "color": "#ee4444",
+    "bossName": "P-hat, the Vote Counter",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Inference for categorical data: proportions",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/xfb5d8e68:inference-categorical-proportions"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      },
+      {
+        "kind": "youtube",
+        "title": "Tarrou's Chalk Talk — AP Stats hub",
+        "channel": "Mr. Tarrou",
+        "url": "https://www.profrobbob.com/ap-statistics"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "numeral": "VII",
+    "title": "Inference for Means",
+    "tagline": "The t-distribution's courtroom",
+    "topics": [
+      "The t-distribution & degrees of freedom",
+      "One-sample t-interval & t-test",
+      "Two-sample t-procedures",
+      "Matched pairs design",
+      "Choosing the correct procedure"
+    ],
+    "weight": "10–18%",
+    "difficulty": 3,
+    "color": "#b8d930",
+    "bossName": "Gosset, Keeper of Small Samples",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Inference for quantitative data: means",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/xfb5d8e68:inference-quantitative-means"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      },
+      {
+        "kind": "youtube",
+        "title": "jbstatistics — inference for means",
+        "channel": "jbstatistics",
+        "url": "https://www.youtube.com/channel/UCiHi6xXLzi9FMr9B0zgoHqA"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "numeral": "VIII",
+    "title": "Chi-Square Inference",
+    "tagline": "When categories collide",
+    "topics": [
+      "Goodness-of-fit test",
+      "Test for homogeneity",
+      "Test for independence",
+      "Expected counts & conditions",
+      "Reading χ² output"
+    ],
+    "weight": "2–5%",
+    "difficulty": 3,
+    "color": "#f9744b",
+    "bossName": "χ², the Counter of Categories",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Chi-square tests",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/chi-square-tests"
+      },
+      {
+        "kind": "youtube",
+        "title": "Chi-square statistic for hypothesis testing",
+        "channel": "Khan Academy",
+        "url": "https://www.youtube.com/watch?v=jABsbNBPXIk"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "numeral": "IX",
+    "title": "Inference for Slopes",
+    "tagline": "Regression under pressure",
+    "topics": [
+      "Confidence interval for slope β",
+      "Significance test for slope",
+      "Conditions (Linear, Independent, Normal, Equal SD, Random)",
+      "Reading computer regression output",
+      "Interpreting in context"
+    ],
+    "weight": "2–5%",
+    "difficulty": 5,
+    "color": "#1d2d50",
+    "bossName": "β, the Final Slope",
+    "resources": [
+      {
+        "kind": "khan",
+        "title": "Inference for slopes (linear regression)",
+        "channel": "Khan Academy",
+        "url": "https://www.khanacademy.org/math/ap-statistics/inference-slope-linear-regression"
+      },
+      {
+        "kind": "apdaily",
+        "title": "AP Daily — Statistics (full playlist)",
+        "channel": "College Board",
+        "url": "https://www.youtube.com/playlist?list=PLoGgviqq4845u-QDW3bikMhC4uQsuYDpy"
+      },
+      {
+        "kind": "youtube",
+        "title": "Tarrou's Chalk Talk — AP Stats hub",
+        "channel": "Mr. Tarrou",
+        "url": "https://www.profrobbob.com/ap-statistics"
+      }
+    ]
+  }
+]
